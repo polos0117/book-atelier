@@ -8,6 +8,10 @@
 이 안내글은 첫 `##` 앞이라 읽히지 않는다. `node tests/patch.cjs` 가 모양을 본다.
 
 
+## 2026-11-29 · claude · core v8 블록
+- lib/prompt-spec.js — core v8 얼굴 낱말 블록(화풍공방 core/v8)
+- prompt.html — ?v=face8 · casual-tree-v2.js ?v=far1(앞서 바뀐 공용 모듈 캐시)
+
 ## 2026-11-26 · claude · 공용 casual-tree.js 받기(세계 장면 장소)
 - lib/casual-tree.js — 공용(style-atelier/shared) 그대로: isRequired 가 required.world.scene_places 를 본다(삼국지 2026-11-26). 이 공방 표엔 그 칸이 없어 하는 일은 같다
 - prompt.html — casual-tree.js ?v=req1
